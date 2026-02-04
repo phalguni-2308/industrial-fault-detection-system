@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Idea Igniters - Hackathon Project</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f0f0;
+            text-align: center;
+            padding: 50px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+        h1 {
+            color: #3366cc;
+        }
+        .team {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 20px;
+        }
+        .member {
+            background: #e6f2ff;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        button {
+            background: #3366cc;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>⚙️ IDEA IGNITERS</h1>
+        <h2>Industrial Fault Detection System</h2>
+        
+        <div class="team">
+            <div class="member">
+                <h3>Phalguni Maharana</h3>
+                <p>C++ Algorithm Design</p>
+            </div>
+            <div class="member">
+                <h3>Rohan Kumar</h3>
+                <p>Python Simulation & Dashboard</p>
+            </div>
+        </div>
+        
+        <p>B.Tech CSE (AI & ML) - 1st Year<br>
+        JIMS Engineering Management Technical Campus</p>
+        
+        <h3>Our Project Features:</h3>
+        <ul style="text-align: left; display: inline-block;">
+            <li>Real-time fault detection</li>
+            <li>Sensor data simulation</li>
+            <li>Interactive dashboard</li>
+            <li>Machine learning predictions</li>
+        </ul>
+        
+        <div style="margin: 30px;">
+            <button onclick="showDemo()">🚀 View Live Demo</button>
+            <button onclick="showCode()">📁 View Source Code</button>
+        </div>
+        
+        <p id="message"></p>
+        
+        <script>
+            function showDemo() {
+                document.getElementById("message").innerHTML = 
+                    "Demo launching soon! Our dashboard is being deployed.";
+            }
+            function showCode() {
+                document.getElementById("message").innerHTML = 
+                    "Code available on GitHub! Contact us for access.";
+            }
+        </script>
+    </div>
+</body>
+</html>

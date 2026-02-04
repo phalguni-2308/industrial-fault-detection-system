@@ -1,0 +1,25 @@
+[DEMO VIDEO SCRIPT - 2 MINUTES]
+
+0:00-0:15 - INTRO
+"Hi! We are Idea Igniters - Phalguni and Rohan from JIMS Engineering.
+Today we present our Industrial Fault Detection System."
+
+0:16-0:30 - PROBLEM
+"Industrial machines fail unexpectedly, causing huge losses.
+Current systems detect faults too late."
+
+0:31-0:50 - SOLUTION DEMO (C++)
+Show C++ program running - detecting faults in real-time
+"Here's our C++ core algorithm processing sensor data..."
+
+0:51-1:10 - DATA SIMULATION (Python)
+Show Python generating sensor data with faults
+"Our Python simulation creates realistic industrial data..."
+
+1:11-1:40 - DASHBOARD (Website)
+Show website with live monitoring
+"Our dashboard provides real-time alerts and visualization..."
+
+1:41-2:00 - CONCLUSION
+"Our system detects faults early, predicts failures,
+and saves industries millions. Thank you!"

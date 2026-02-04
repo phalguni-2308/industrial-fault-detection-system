@@ -1,0 +1,26 @@
+DEMO INSTRUCTIONS FOR JUDGES
+============================
+
+Since time is limited, here's how to see our project in action:
+
+PART 1: C++ FAULT DETECTOR
+1. Go to: https://www.onlinegdb.com/
+2. Select C++ language
+3. Copy code from fault_detector.cpp
+4. Click RUN
+5. See real-time fault detection
+
+PART 2: PYTHON SIMULATION
+1. Open Command Prompt/Terminal
+2. Navigate to python folder
+3. Run: python simulate.py
+4. View generated sensor data with faults
+
+PART 3: INTERACTIVE DASHBOARD
+1. Open website/index.html in browser
+2. View live monitoring interface
+3. Click buttons to see interactivity
+
+VIDEO DEMO AVAILABLE UPON REQUEST
+Contact: phalguni2308@gmail.com
+or rohankumar78686@gmail.com

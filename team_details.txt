@@ -1,0 +1,28 @@
+TEAM IDEA IGNITERS
+==================
+
+MEMBER 1: PHALGUNI MAHARANA
+• Role: System Architect
+• Responsibilities: C++ Algorithm Design, Fault Logic, System Integration
+• Skills: C/C++, System Design, Algorithms
+
+MEMBER 2: ROHAN KUMAR
+• Role: Data Scientist
+• Responsibilities: Python Simulation, Data Analysis, Dashboard
+• Skills: Python, SQL, Data Visualization, Machine Learning
+
+INSTITUTION DETAILS:
+• Institute: JIMS Engineering Management Technical Campus
+• Program: B.Tech in Computer Science & Engineering (AI & ML)
+• Year: First Year
+• Location: [Your City]
+
+PROJECT TIMELINE:
+• Idea Conception: [Date]
+• Development: [Date] to [Date]
+• Testing: [Date]
+• Submission: [Today's Date]
+
+ACKNOWLEDGEMENT:
+We thank our institute for providing the platform and
+our mentors for guiding us through this hackathon project.
